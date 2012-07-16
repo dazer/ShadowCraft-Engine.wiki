@@ -1,1 +1,1 @@
-Welcome to the ShadowCraft-Engine wiki!
+Let there be wiki.
