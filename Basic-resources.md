@@ -4,6 +4,11 @@ http://blue.mmo-champion.com/topic/227466-beta-class-balance-analysis/ (mmo-c bl
 Prior to that, we had the coffe with the devs (dev watercooler) and Greg GC shared this post in which he detailed the way some stats (like hit/exp mechanics) will work in MoP:
 http://eu.battle.net/wow/en/blog/3780044/Coffee_With_the_Devs_%E2%80%94_Mists_of_Pandaria_Stat_Changes_-02_03_2012
 
+There's a couple threads devoted to rogue blue feedback; these arethe most beefy ones.
+http://blue.mmo-champion.com/topic/217608-shiv-changes/
+http://blue.mmo-champion.com/topic/226861-rogue/
+http://blue.mmo-champion.com/topic/222421-rogue-feedback-explanation/
+
 Most raw numbers (scaling factors, base stats, etc) can be found by datamining the game client. Some other developers have parsed them for their tools, most notably the SimulationCraft crew:
 http://code.google.com/p/simulationcraft/source/browse/#svn%2Fbranches%2Fmop%2Fengine%2Fdbc
 
