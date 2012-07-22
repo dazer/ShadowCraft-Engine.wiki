@@ -1,8 +1,0 @@
-Sinister Strike (spellID 1752)  
-175% normalized weapon damage.  
-{ "Sinister Strike", 1752, 0x00, 0.000000, 0x01, 0x008, 0x000, 4, 0.0000000, 1, 0, 0.0, 5.0, 0, 1000, 0, 0, 0x000, 0, 0, 0, 0, 2, 0x00000000, 0x0002a5f3, 0, 0, 20, 1.0000000000, 0, 0, { 0x00050010, 0x08000200, 0x00000000, 0x00000400, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000 }, "An instant strike that causes $m1 damage in addition to $m3% of your normal weapon damage.$?s79327[  Awards $s2 combo $lpoint:points;.][]", 0, 0, 0, 0, 0, 0 }, /* 535, 536, 101522 */
-
-Eviscerate (spellID 2098)  
-@90  
-(862\*#CP)+AP\*(.16\*#CP)  
-{ "Eviscerate", 2098, 0x00, 0.000000, 0x01, 0x008, 0x000,  4, 0.0000000,   3,  0,     0.0,     5.0,       0, 1000,    0,         0, 0x000,   0,   0,   0,  0,    2, 0x00000000, 0x0002a5f3,     0,     0, 20,  0.0000000000,  0,      0, { 0x00050010, 0x08100200, 0x00000000, 0x00000400, 0x00000008, 0x00000000, 0x00000000, 0x00000000, 0x00000000, 0x00000000 }, "Finishing move that causes damage per combo point:\r\n   1 point  : ${$m1+(($b1*1)+$AP*0.16)*$<mult>}-${$M1+(($b1*1)+$AP*0.16)*$<mult>} damage\r\n   2 points: ${$m1+(($b1*2)+$AP*0.32)*$<mult>}-${$M1+(($b1*2)+$AP*0.32)*$<mult>} damage\r\n   3 points: ${$m1+(($b1*3)+$AP*0.48)*$<mult>}-${$M1+(($b1*3)+$AP*0.48)*$<mult>} damage\r\n   4 points: ${$m1+(($b1*4)+$AP*0.64)*$<mult>}-${$M1+(($b1*4)+$AP*0.64)*$<mult>} damage\r\n   5 points: ${$m1+(($b1*5)+$AP*0.8)*$<mult>}-${$M1+(($b1*5)+$AP*0.8)*$<mult>} damage", 0, "$mult=$?s16511[${(((100+$76808m1))/100)}][${1.00}]", 0, 0, 0, 0 }, /* 622 */
