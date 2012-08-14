@@ -11,6 +11,7 @@ There's a couple threads devoted to rogue blue feedback; these arethe most beefy
 
 Most raw numbers (scaling factors, base stats, etc) can be found by datamining the game client. Some other developers have parsed them for their tools, most notably the SimulationCraft crew:
 * http://code.google.com/p/simulationcraft/source/browse/#svn%2Fbranches%2Fmop%2Fengine%2Fdbc
+* http://elitistjerks.com/f79/t40904-elemental_esse_stat_spreadsheet_updated_4_0_1_a/p4/#post1774938
 
 Other sites devoted to datamining with huge databases:
 * http://mop.wowhead.com
