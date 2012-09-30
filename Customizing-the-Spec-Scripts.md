@@ -1,6 +1,6 @@
 You will need a basic understanding of programming jargon to understand the following post. While you will probably be able to get by without understanding parameters, variables and functions, I will make no effort to explain things further.
 
-## test_level, test_race, test_class
+### test_level, test_race, test_class
 Example: test_level = 90
 test_race = race.Race('night_elf')
 test_class = 'rogue'
