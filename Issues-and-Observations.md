@@ -2,7 +2,7 @@ Zen Alchemist Stone might not be correct.
 
 Shadow Blades damage doesn't seem right.
 
-Need to find out if Evisc is 16% or 20% AP per CP.
+Simple and brief testing suggests Eviscerate scales at 20% AP. Still isn't confirmed by a blue, wowhead and wowdb both claim 16% still.
 
 Combat has less Evisc damage than SimC, but more Rupture damage. Probably just an issue where their script is out of date.
 
