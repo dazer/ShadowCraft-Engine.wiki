@@ -6,7 +6,7 @@ Shadow Blades damage seems off.
 
 'real_ppm' needs another set of eyes. I'm not sure if I did it right. It seemed to inflate DPS a decent amount more than a change like this should have.
 
-**Closed Issues**:
+**"Closed" Issues**:
 
 Need to fix talent EP weight calc. It shouldn't keep the current talent when testing others.
 
