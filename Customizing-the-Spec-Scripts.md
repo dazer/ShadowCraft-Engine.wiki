@@ -49,7 +49,7 @@ In the above example, the first 3 represents Shadow Focus if the player was a 90
 Example: glyph_list = ['recuperate', 'sprint'] 
 test_glyphs = glyphs.Glyphs(test_class, *glyph_list)
 
-glyph_list is an array of strings for the glyphs used. When passing the glyph_list, the asterisk must be in front of the variable name. The asterisk prevents python from changing the data structure. There is no distinction between minor and major glyphs, and they are left up to the user and/or front-end to properly manage.
+glyph_list is an array of strings for the glyphs used. When passing the glyph_list, the asterisk must be in front of the variable name. The asterisk tells python how to handle the data structure properly, and exceeds the scope of this posting. There is no distinction between minor and major glyphs, and they are left up to the user and/or front-end to properly manage.
 
 https://github.com/dazer/ShadowCraft-Engine/blob/master/shadowcraft/objects/glyphs_data.py
 
@@ -60,14 +60,37 @@ This is an Assassination example, the Combat and Sub Cycle instantiation looks l
 
 The parameters vary with each spec, and you can see the available parameters here: https://github.com/dazer/ShadowCraft-Engine/blob/master/shadowcraft/calcs/rogue/Aldriana/settings.py
 
-## test_settings
-test_settings = settings.Settings(test_cycle, response_time=.5, duration=360, dmg_poison='dp', utl_poison='lp', is_pvp=False)
+Assassination:
+min_envenom_size_non_execute, min_envenom_size_execute: these are the minimum number of CPs for a finisher when outside and inside, respectively, execute range. This currently only applies when not spec'ed into Anticipation.
+prioritize_rupture_uptime_non_execute, prioritize_rupture_uptime_execute: Tells the engine to get rupture up at all costs. This currently only applies when not spec'ed into Anticipation.
 
-These are the settings that don't apply to a specific spec, but to the player and calculations in general. response_time is the player delay, duration is the fight duration, dmg_poison is damaging poison ('dp' or 'wp'), utl_poison is the utility poison ('lp', 'cp', 'pp', 'mnp'). The poison options are an acronym, 'dp' is Deadly Poison, 'lp' is Leeching Poison, etc.
+Combat:
+Every Combat setting is a boolean, that is it must be True or False.
+use_rupture: This tells the engine to weave Rupture in, instead of Eviscerate.
+ksp_immediately: You can either use KSpree on CD (True), or wait until Deep Insight, aka BG30 (False).
+revealing_strike_pooling: Spaces out the RvS casts, to represent pooling as soon as the last RvS debuff expires.
+blade_flurry: It will add a Blade Flurry damage section to the final damage breakdown. 
+
+Subtlety:
+raid_crits_per_second: This is the estimated number of crits from every raid and party member, not just your own, nor just your party if you're in a raid. 
+use_hemorrhage: 'always', 'never', or an integer. The Sub calcs can only do 'always' modeling when not wielding a dagger in the MH. The integer is the gap between casts, ideally the duration of the bleed which is 24s.
+
+## test_settings
+test_settings = settings.Settings(test_cycle, time_in_execute_range=.35, tricks_on_cooldown=True, response_time=.5, dmg_poison='dp', utl_poison=None, duration=300, use_opener='always', opener_name='default', is_pvp=False, stormlash=False)
+
+These are the settings that don't necessarily apply to a specific spec, but to the player and calculations in general. response_time is the player delay, duration is the fight duration, dmg_poison is damaging poison ('dp' or 'wp'), utl_poison is the utility poison ('lp', 'cp', 'pp', 'mnp'). The poison options are an acronym, 'dp' is Deadly Poison, 'lp' is Leeching Poison, etc.
 
 is_pvp enables pvp mode, and starts to factor in pvp power, pvp resilience, and enables the EP weight for pvp_power.
 
-## Tables that can be pulled
-There are many tables that can be pulled, the most common two are ep_values, and dps_breakdown. Additional ones include calculator.get_oh_weapon_modifier() (nice for Combat spec), calculator.get_weapon_ep(), calculator.get_talents_ranking(), and calculator.get_glyphs_ranking().
+duration is the fight duration, response time is used for customizing the impact of latency and human response time. 0.5s is a very tight response time.
 
-The variable that stores the table returned needs to be placed in the list: dicts_for_pretty_print.
+stormlash is a mixed bag. You can set 3 values, True, False, or a integer. True gets converted into a single stormlash totem used on CD. False is none at all. An integer is the number of stormlash totems staggered that can be used on CD. So if you have two shaman dropping stormlash every 5min, we can account for both.
+
+opener_name and use_opener let use handle things like Ambush, or Garrote, out of stealth, and after a Vanish. The opener_name can be almost any ability you want, finishers are not included. use_opener however, needs to be one of a couple different strings. 'opener' is to only use that ability once at the start of the fight. 'always', for use that ability on cooldown. 'never', for don't even bother getting into stealth.
+
+These last two values don't really work with Subtlety however, as Sub requires Vanish for DPS in a different manner, and has to be utilized differently.
+
+## Tables that can be pulled
+There are many tables that can be pulled, the most common two are ep_values, and dps_breakdown. Additional ones include calculator.get_oh_weapon_modifier() (nice for Combat spec), calculator.get_weapon_ep(), calculator.get_talents_ranking(), calculator.get_self_healing(), and calculator.get_glyphs_ranking().
+
+The variable that stores the table returned needs to be placed in the list: dicts_for_pretty_print. Failing to do so will not display the data.
