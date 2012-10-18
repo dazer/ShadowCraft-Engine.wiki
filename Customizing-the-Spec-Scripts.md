@@ -61,19 +61,19 @@ This is an Assassination example, the Combat and Sub Cycle instantiation looks l
 The parameters vary with each spec, and you can see the available parameters here: https://github.com/dazer/ShadowCraft-Engine/blob/master/shadowcraft/calcs/rogue/Aldriana/settings.py
 
 Assassination:
-min_envenom_size_non_execute, min_envenom_size_execute: these are the minimum number of CPs for a finisher when outside and inside, respectively, execute range. This currently only applies when not spec'ed into Anticipation.
-prioritize_rupture_uptime_non_execute, prioritize_rupture_uptime_execute: Tells the engine to get rupture up at all costs. This currently only applies when not spec'ed into Anticipation.
+* min_envenom_size_non_execute, min_envenom_size_execute: these are the minimum number of CPs for a finisher when outside and inside, respectively, execute range. This currently only applies when not spec'ed into Anticipation.
+* prioritize_rupture_uptime_non_execute, prioritize_rupture_uptime_execute: Tells the engine to get rupture up at all costs. This currently only applies when not spec'ed into Anticipation.
 
 Combat:
 Every Combat setting is a boolean, that is it must be True or False.
-use_rupture: This tells the engine to weave Rupture in, instead of Eviscerate.
-ksp_immediately: You can either use KSpree on CD (True), or wait until Deep Insight, aka BG30 (False).
-revealing_strike_pooling: Spaces out the RvS casts, to represent pooling as soon as the last RvS debuff expires.
-blade_flurry: It will add a Blade Flurry damage section to the final damage breakdown. 
+* use_rupture: This tells the engine to weave Rupture in, instead of Eviscerate.
+* ksp_immediately: You can either use KSpree on CD (True), or wait until Deep Insight, aka BG30 (False).
+* revealing_strike_pooling: Spaces out the RvS casts, to represent pooling as soon as the last RvS debuff expires.
+* blade_flurry: It will add a Blade Flurry damage section to the final damage breakdown. 
 
 Subtlety:
-raid_crits_per_second: This is the estimated number of crits from every raid and party member, not just your own, nor just your party if you're in a raid. 
-use_hemorrhage: 'always', 'never', or an integer. The Sub calcs can only do 'always' modeling when not wielding a dagger in the MH. The integer is the gap between casts, ideally the duration of the bleed which is 24s.
+* raid_crits_per_second: This is the estimated number of crits from every raid and party member, not just your own, nor just your party if you're in a raid. 
+* use_hemorrhage: 'always', 'never', or an integer. The Sub calcs can only do 'always' modeling when not wielding a dagger in the MH. The integer is the gap between casts, ideally the duration of the bleed which is 24s.
 
 ## test_settings
 test_settings = settings.Settings(test_cycle, time_in_execute_range=.35, tricks_on_cooldown=True, response_time=.5, dmg_poison='dp', utl_poison=None, duration=300, use_opener='always', opener_name='default', is_pvp=False, stormlash=False)
