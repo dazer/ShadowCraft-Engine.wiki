@@ -19,6 +19,8 @@ wxPython: http://wxpython.org/download.php#stable
 # Setting up Shadowcraft
 First you need to download the Shadowcraft-Engine ( https://github.com/dazer/ShadowCraft-Engine/zipball/master ), then extract it. You can name the folder whatever you want, but all the contents need to keep their original name.
 
+There is a strongly encouraged step (Win only) before continuing with the last two steps. You should add Python to the system path. This will save time and prevent headaches later on. http://stackoverflow.com/questions/3701646/how-to-add-to-the-pythonpath-in-windows-7
+
 Next, open up Command Prompt (Win), Terminal (OS X), or Konsole/Terminal/etc (Linux). Type 'cd' into the window, followed by the path name to the Shadowcraft contents, followed by "scripts".
 * On Windows, this might look similar to this "> cd C:\Users\user_name\Downloads\dazer-ShadowCraft-xxxxxxxxx\scripts\".
 * On OS X, it might look like this "$ cd ~/Downloads/dazer-ShadowCraft-xxxxxxxxx/scripts/".
