@@ -1,4 +1,4 @@
-Let there be wiki.
+Advanced Parameters: https://github.com/dazer/ShadowCraft-Engine/wiki/Advanced-Parameters
 
 Armor: https://github.com/dazer/ShadowCraft-Engine/wiki/Armor
 
