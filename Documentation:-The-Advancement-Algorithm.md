@@ -1,6 +1,6 @@
 There's a particularly odd line of code you will see in ShadowCraft from time to time. It consists of n/(n+x), usually multiplied against something else. This is actually a variation on the basic multiplication that influences haste, mastery, and more, except that it functions to reverse that process.
 
-When you have 15% haste, your passive energy regens 15% faster. What this means is that to accomplish that same end amount of energy, you only need to regen for 1/(1+.15) of the time you would have otherwise. This is because a\*1.15=b => 1=b/1.15. Of course, this can also be rewritten as a\*(1.15/1)=b => a=b/(1.15/1) => a=b\*(1/1.15) => a=b\*(1/(1+.15)).
+When you have 15% haste, your passive energy regens 15% faster. What this means is that to accomplish that same end amount of energy, you only need to regen for `1/(1+.15)` of the time you would have otherwise. This is because `a\*1.15=b` => `1=b/1.15`. Of course, this can also be rewritten as `a\*(1.15/1)=b` => `a=b/(1.15/1)` => `a=b\*(1/1.15)` => `a=b\*(1/(1+.15))`.
 
 This is the central point behind using this equation. That you can reverse engineer the impact of advancing through "time" faster than reality. This does raise a particular problem though, since each formula needs to be tailored for each mechanic, and isn't easily put into a general purpose solution.
 
