@@ -11,3 +11,9 @@ The simplest way to convert this into a formula is to work backwards, rather tha
 This specific mechanic is handled in ShC as so: `(1/avg_rb_effect) / (offensive_finisher_rate + (1/avg_rb_effect))` which translates to `n/(x+n)`.
 
 Sinister Calling has this same pattern. Since you start at .5 ticks per second, and you want to double the tick rate, you would need another .5 ticks per second from SC. You end up with `.5/(.5+x)=y`, a very similar formula to the Restless Blades calculation, just a different 'n' value and x should, obviously, be generated to fit the problem as well.
+
+---
+
+The reason 'n' has to change is because time dilation is easier done when you base the formula around 'x'. The reality is that there are many ways to structure this formula, but when you have a rate in seconds (as Shadowcraft operates), it's easier to keep the 'n' value also in a per second rate. You can, knowing this, look back on 'n' and see why  .5 is used in the example above. 0.5 is the tick rate for rupture. 
+
+Restless Blades is a little more complicated. The interval and proc significance always need to be on the same terms, which is why 'n' isn't as simple. If you have a Restless Blades proc impact of 5s, then you should be doing the calculations as `.2/(.2+x)=y`. As you can notice, a 5s proc every 5s gives you half the CD with .2/(.2+.2)=0.5. This is really important if you ever need to model non-5CP finisher rotations, otherwise the calculations will overestimate the potential of 4CP finishers.
