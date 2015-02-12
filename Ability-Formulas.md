@@ -1,7 +1,5 @@
 https://simulationcraft.googlecode.com/svn/branches/mop/engine/dbc/sc_spell_data.inc  
-All attacks normalized unless otherwise stated.  
-
-Bonus_Damage: Some abilities grant bonus damage, ie "Sinister Strike does X% Weapon damage PLUS Y." This is the Y.
+Assume all attacks are normalized unless a white swing or otherwise stated.  
 
 Weapon_Strike_%: Abilities usually have some sort of modifier, ie "Mutilate hits for 200% weapon damage".
 
@@ -12,9 +10,9 @@ Type_Normalizer:
 2.8 Xbox/Bow/Gun
 3.3 2H Sword/Axe/Mace/Polearm/Stave
 
-**Weapon_Strike_% * (AP/14 * Type_Normalizer + Bonus_Damage)**
+**Weapon_Strike_% * (AP/3.5 * Type_Normalizer)**
 
 ## Normal Weapon Strikes
 Weapon Speed: The speed of the weapon used to make the attack. Always assume it's the MH unless explicitly stated that it's the OH (or basic logic indicates as such).
 
-**Weapon_Strike_% * (AP/14 * Weapon_Speed + Bonus_Damage)**
+**Weapon_Strike_% * (AP/3.5 * Weapon_Speed)**
